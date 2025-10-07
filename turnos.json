@@ -1,0 +1,30 @@
+{
+    "Cardiología": {
+        "2025-12-12": {
+            "10:00": {
+                "paciente": "Nax",
+                "dni": "25029029",
+                "fecha": "2025-12-12",
+                "hora": "10:00"
+            }
+        }
+    },
+    "Dermatología": {},
+    "Ginecología": {},
+    "Neurología": {},
+    "Oftalmología": {},
+    "Otorrinolaringología": {},
+    "Pediatría": {},
+    "Traumatología": {},
+    "Urología": {
+        "2025-12-12": {
+            "10:00": {
+                "paciente": "Nax",
+                "dni": "25029029",
+                "fecha": "2025-12-12",
+                "hora": "10:00"
+            }
+        }
+    },
+    "Odontología": {}
+}

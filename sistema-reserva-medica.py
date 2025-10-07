@@ -9,7 +9,7 @@ ESPECIALIDADES = [
 ]
 
 def cargar_datos():
-    """Carga el archivo JSON de turnos o lo crea vacío si no existe."""
+    
     if not os.path.exists(ARCHIVO_JSON):
         datos = {esp: {} for esp in ESPECIALIDADES}
         guardar_datos(datos)
